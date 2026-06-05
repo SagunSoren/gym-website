@@ -35,7 +35,7 @@ export default function Testimonials() {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-16 items-start">
-          <h2 className="text-5xl font-black text-white leading-tight tracking-tighter uppercase sticky top-28">
+          <h2 className="text-5xl font-black text-white leading-tight tracking-tighter uppercase xl:sticky top-28">
             Members Who <br />
             <span className="text-[#E8FF00]">Changed</span> <br />
             Their Lives

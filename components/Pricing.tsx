@@ -5,8 +5,8 @@ import { useState } from "react";
 const plans = [
   {
     name: "Starter",
-    monthly: 29,
-    annual: 19,
+    monthly: 1500,
+    annual: 1000,
     desc: "Perfect for beginners building a habit",
     features: [
       "Access to gym floor (6am–10pm)",
@@ -20,8 +20,8 @@ const plans = [
   },
   {
     name: "Pro",
-    monthly: 59,
-    annual: 39,
+    monthly: 4000,
+    annual: 3500,
     desc: "Most popular. Maximum results.",
     features: [
       "24/7 gym access",
@@ -36,8 +36,8 @@ const plans = [
   },
   {
     name: "Elite",
-    monthly: 99,
-    annual: 75,
+    monthly: 5000,
+    annual: 4000,
     desc: "For athletes who want it all",
     features: [
       "Everything in Pro",
@@ -118,7 +118,7 @@ export default function Pricing() {
               </div>
               <div className="flex items-end gap-2 mb-2">
                 <span className="text-5xl font-black">
-                  ${annual ? plan.annual : plan.monthly}
+                ₹{annual ? plan.annual : plan.monthly}
                 </span>
                 <span className={`text-sm mb-2 ${plan.highlight ? "text-black/60" : "text-zinc-500"}`}>/mo</span>
               </div>

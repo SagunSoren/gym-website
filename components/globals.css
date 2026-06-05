@@ -5,10 +5,13 @@
 @layer base {
   * {
     box-sizing: border-box;
+    html { scroll-behavior: smooth; }
+    body { background: #000; color: #fff; -webkit-font-smoothing: antialiased; }
   }
 
   html {
     scroll-behavior: smooth;
+    max-width: 100%;
   }
 
   body {
@@ -16,6 +19,8 @@
     color: #fff;
     font-family: var(--font-sans), sans-serif;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    max-width: 100%;
   }
 }
 

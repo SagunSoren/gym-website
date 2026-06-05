@@ -42,7 +42,7 @@ export default function Navbar() {
             <Link
               key={link.label}
               href={link.href}
-              className="text-sm font-medium text-zinc-400 hover:text-white transition-colors tracking-wide uppercase"
+              className="text-sm font-medium text-white hover:text-[#E8FF00] transition-colors tracking-wide uppercase"
             >
               {link.label}
             </Link>

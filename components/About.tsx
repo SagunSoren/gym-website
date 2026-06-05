@@ -37,7 +37,7 @@ export default function About() {
               }}
             />
             {/* Floating badge */}
-            <div className="absolute -bottom-6 -right-6 bg-[#E8FF00] text-black p-6 w-40 h-40 flex flex-col items-center justify-center text-center">
+            <div className="absolute xl:-bottom-6 xl:-right-6 max-xl:-bottom-6 bg-[#E8FF00] text-black p-6 w-40 h-40 flex flex-col items-center justify-center text-center">
               <span className="text-4xl font-black leading-none">10+</span>
               <span className="text-xs font-bold uppercase tracking-widest mt-1">Years of Excellence</span>
             </div>
